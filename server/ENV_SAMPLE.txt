@@ -1,0 +1,15 @@
+MONGO_URI=your_mongo_atlas_uri
+JWT_SECRET=supersecretjwt
+PORT=5001
+
+CLIENT_ORIGIN=http://localhost:5173
+
+CLOUDINARY_CLOUD_NAME=your_cloud_name
+CLOUDINARY_API_KEY=your_api_key
+CLOUDINARY_API_SECRET=your_api_secret
+
+EMAIL_USER=yourgmail@gmail.com
+EMAIL_PASS=your_gmail_app_password
+# Note: Remove spaces from EMAIL_PASS if present (e.g., "clmi artr tsix pejs" should be "clmiartrtsixpejs")
+
+
